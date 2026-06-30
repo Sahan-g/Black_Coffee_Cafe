@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.rsuser
+
+# IDE state
+.vs/
+.vscode/
+
+# ASP.NET Core secrets and local settings
+secrets.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
