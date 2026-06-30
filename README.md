@@ -162,27 +162,3 @@ If the password is blank, admin seeding is skipped.
 https://localhost:44309/
 ```
 
-If your local port differs, update that value or move it into configuration.
-
-- The codebase still contains a number of pre-existing compiler warnings unrelated to the secret cleanup and refactor.
-
-- The target framework is `net7.0`, which is out of support. Upgrading to a supported .NET version should be treated as a separate change.
-
-## Git Hygiene
-
-The repository now includes a `.gitignore` for:
-
-- `bin/`
-- `obj/`
-- `.vs/`
-- local config and secret files
-- common user-specific artifacts
-
-If build output or IDE state is already tracked in git, `.gitignore` will not remove them automatically. They need to be untracked explicitly in a separate git cleanup step.
-
-## Suggested Next Steps
-
-- move the checkout domain into configuration
-- replace raw `SqlConnection` data access with a consistent data access layer
-- upgrade from `net7.0`
-- address the existing nullable and model warnings
